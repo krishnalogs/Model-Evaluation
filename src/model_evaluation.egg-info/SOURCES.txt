@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/model_eval/__init__.py
+src/model_eval/cli.py
+src/model_eval/evaluator.py
+src/model_evaluation.egg-info/PKG-INFO
+src/model_evaluation.egg-info/SOURCES.txt
+src/model_evaluation.egg-info/dependency_links.txt
+src/model_evaluation.egg-info/entry_points.txt
+src/model_evaluation.egg-info/requires.txt
+src/model_evaluation.egg-info/top_level.txt
+tests/test_evaluator.py

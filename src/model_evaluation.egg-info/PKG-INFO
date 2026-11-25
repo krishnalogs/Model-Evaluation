@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: model-evaluation
+Version: 0.1.0
+Summary: A small Python framework for evaluating machine-learning models.
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: pandas>=2.2
