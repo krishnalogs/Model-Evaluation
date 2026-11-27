@@ -52,6 +52,7 @@ logs/
 # Local environment and secrets
 .env
 .env.*
+!.env.example
 *.local
 *.pem
 *.key

@@ -1,7 +1,11 @@
 Metadata-Version: 2.4
 Name: model-evaluation
 Version: 0.1.0
-Summary: A small Python framework for evaluating machine-learning models.
-Requires-Python: >=3.10
+Summary: An async, cached benchmark runner for comparing large language models.
+Requires-Python: >=3.12
+Requires-Dist: httpx>=0.27
+Requires-Dist: matplotlib>=3.8
 Requires-Dist: numpy>=1.26
 Requires-Dist: pandas>=2.2
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: PyYAML>=6.0

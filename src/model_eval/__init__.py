@@ -1,4 +1,5 @@
 from .evaluator import EvaluationResult, ModelEvaluator
+from .benchmark import Benchmark, evaluate
 
-__all__ = ["EvaluationResult", "ModelEvaluator"]
+__all__ = ["Benchmark", "EvaluationResult", "ModelEvaluator", "evaluate"]
 

@@ -1,0 +1,70 @@
+evaluation:
+  task: question_answering
+  sample_size: 100
+  seed: 42
+  concurrency: 5
+  retries: 3
+  retry_backoff_seconds: 1
+  timeout_seconds: 60
+  metrics:
+    - exact_match
+    - rouge_l
+  system_prompt: "Answer the user accurately and concisely."
+
+paths:
+  dataset: examples/qa.csv
+  output_dir: results
+  cache: .cache/responses.sqlite3
+
+# Model IDs and prices are examples. Verify current provider IDs and pricing before a run.
+# Costs are USD per 1 million tokens; set local-model prices to zero unless applicable.
+models:
+  - name: Claude Sonnet 5.5
+    provider: anthropic
+    model: claude-sonnet-5-5
+    api_key_env: ANTHROPIC_API_KEY
+    input_cost_per_million: 3.0
+    output_cost_per_million: 15.0
+    max_tokens: 1024
+    temperature: 0.0
+  - name: Claude Opus 5.5
+    provider: anthropic
+    model: claude-opus-5-5
+    api_key_env: ANTHROPIC_API_KEY
+    input_cost_per_million: 15.0
+    output_cost_per_million: 75.0
+    max_tokens: 1024
+    temperature: 0.0
+  - name: Claude Haiku 5.5
+    provider: anthropic
+    model: claude-haiku-5-5
+    api_key_env: ANTHROPIC_API_KEY
+    input_cost_per_million: 0.8
+    output_cost_per_million: 4.0
+    max_tokens: 1024
+    temperature: 0.0
+  - name: OpenAI GPT-4.1 mini
+    provider: openai
+    model: gpt-4.1-mini
+    api_key_env: OPENAI_API_KEY
+    input_cost_per_million: 0.4
+    output_cost_per_million: 1.6
+    max_tokens: 1024
+    temperature: 0.0
+  - name: Google Gemini 2.5 Flash
+    provider: gemini
+    model: gemini-2.5-flash
+    api_key_env: GOOGLE_API_KEY
+    input_cost_per_million: 0.3
+    output_cost_per_million: 2.5
+    max_tokens: 1024
+    temperature: 0.0
+  - name: Qwen 2.5 7B (Ollama)
+    provider: ollama
+    model: qwen2.5:7b
+    api_key_env: ""
+    base_url: http://localhost:11434/v1
+    input_cost_per_million: 0
+    output_cost_per_million: 0
+    max_tokens: 1024
+    temperature: 0.0
